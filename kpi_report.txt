@@ -1,0 +1,194 @@
+Monthly KPI Report — December 2024
+
+Title: Monthly Subscription Business KPI Summary – December 2024
+Department: Finance
+Summary:
+December showed an increase in churn from 3.2% → 5.8%, along with a slowdown in new conversions. Customer complaints rose, and average support response times increased.
+
+Key Metrics:
+
+Churn Rate: 5.8% (↑2.6%)
+
+MRR: ₹42.3M (↓3.5%)
+
+New Subscriptions: 1,210 (↓12%)
+
+Customer Complaints: 830 (↑22%)
+
+Support Avg. Response Time: 18 min (vs. 9 min last month)
+
+System Downtime: 3.4 hours (↑ from 0.5 hours)
+
+Notable Events:
+
+Price increase implemented on Dec 5 (₹999 → ₹1199 for Pro plan).
+
+Major outage on Dec 12 affecting 30% of users for 2.4 hours.
+
+Support team short-staffed due to holiday leaves.
+
+Analyst Notes:
+
+Increase in churn strongly correlates with complaints following the Dec 12 outage.
+
+Price increase appears to have triggered cancellations, especially in small businesses.
+
+Support Ticket Log — December 2024
+
+Total Tickets: 4,320
+Common Categories:
+
+Service outage issues — 28%
+
+Billing/price increase concerns — 21%
+
+Slow application performance — 16%
+
+Account login failures — 9%
+
+Critical Observations:
+
+Spike in outage-related tickets on Dec 12 (1,024 tickets in one day).
+
+Customers from the “Pro” plan submitted 40% more complaints after the price hike.
+
+Tickets about slow performance increased after deployment of v2.9.
+
+Representative Ticket Notes:
+
+“Our team could not access dashboards for hours.”
+
+“Price increased suddenly with no clear communication.”
+
+“System slower since last update.”
+
+Engineering Deployment Log
+
+Deployment Version: v2.9
+Date: Dec 10, 2024
+Changes Introduced:
+
+New analytics pipeline
+
+Cache eviction policy updated
+
+Background job scheduler rewritten
+
+Issues Post-Deployment:
+
+Increased CPU load by 38%
+
+Redis cache thrashing observed
+
+Latency increased for dashboard queries
+
+Multiple customer reports of slow loading
+
+Incident on Dec 12 due to job scheduler misconfiguration (root cause)
+
+Response Actions:
+
+Rollback of scheduler
+
+Hotfix patch v2.9.1 deployed on Dec 14
+
+Finance Document — Pricing Review
+
+Date: Dec 3, 2024
+Subject: Subscription Pricing Update
+Details:
+
+Pro plan increased from ₹999 → ₹1199
+
+Premium unchanged
+
+Reason: rising infrastructure costs
+
+Forecast Impact:
+
+Expected 3–4% short-term increase in churn
+
+Communications team scheduled emails on Dec 4
+
+Actual Outcome:
+
+Churn increase exceeded forecasts, reaching ~6%
+
+Communication campaign resulted only in a 22% open rate
+
+Customer Satisfaction (CSAT/NPS) Report
+
+NPS: Dropped from +41 to +27
+CSAT: 4.2/5 → 3.7/5
+
+Low Scores Correlations:
+
+Outage on Dec 12
+
+Price hike on Dec 5
+
+Slow dashboard performance (post v2.9)
+
+Customer Comments:
+
+“The service is too unreliable lately.”
+
+“Not worth the increased price.”
+
+“Performance issues affect our daily work.”
+
+Sales Team Q4 Review
+
+Observations:
+
+Demo-to-close ratio decreased by 9%
+
+Prospects from SaaS agencies complained about slow demo dashboard
+
+Competitor X launched a discount campaign in December
+
+Lost 17 deals citing pricing as the key reason
+
+Operations Event Log
+
+Events in December:
+
+8 support agents on leave from Dec 20–31
+
+SLA breaches: 14 (vs 3 in previous month)
+
+Queue backup during outage: max waiting time 42 minutes
+
+Internal monitoring delay due to misconfigured alerting rule
+
+Marketing Analytics Insight
+
+Campaigns:
+
+Holiday promo underperformed: CTR 0.8% (vs expected 1.5%)
+
+Negative sentiment spike on Twitter around Dec 12 outage
+
+Price-hike announcement had 900+ comments, 40% negative
+
+HR Attendance & Productivity Record
+
+Key Notes:
+
+14% lower staffing in December
+
+Support & SRE teams most affected by leaves
+
+Temporary contractors hired but insufficiently trained
+
+Executive Summary Note — Q4 End
+
+Primary Issues:
+
+Churn spike driven by combination of outage, price increase, and performance degradation
+
+System reliability and communication gaps need strategic overhaul
+
+Predictive monitoring and capacity planning recommended
+
+Need root-cause analytics to tie KPIs with operational events

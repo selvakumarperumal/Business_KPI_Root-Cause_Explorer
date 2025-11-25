@@ -1,0 +1,14 @@
+[project]
+name = "business-kpi-root-cause-explorer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "amazon-bedrock-haystack>=5.2.0",
+    "amazon-sagemaker-haystack>=0.3.0",
+    "haystack-ai>=2.20.0",
+    "neo4j-haystack>=2.2.1",
+    "pydantic-settings>=2.12.0",
+    "python-dotenv>=1.2.1",
+]
